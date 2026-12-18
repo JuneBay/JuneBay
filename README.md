@@ -45,13 +45,13 @@
 
 ## 누구인가 / Who I Am
 
-**MACROBAY는 전준배 1인의 시스템 아키텍처 스튜디오입니다.**
+**MACROBAY는 1인 시스템 아키텍처 스튜디오입니다.**
 - 25년+ 시스템 설계·운영 (금융, AI, IoT, 지리정보, 자동화)
 - 코드만 짜고 끝내지 않습니다 — **"비즈니스 목표 → 작동하는 시스템"** 까지 제가 마무리짓습니다
 - $0 인프라 / 3년+ 무중단 운영 — 만들어 놓고 지금까지 직접 운영해 온 결과입니다
 - **"이론적 완벽함보다 현실 운영 가능성"** — 비용·운영 지속성 우선 설계
 
-**MACROBAY is the one-person systems architecture studio of JoonBae Jhun**, a senior architect with 25+ years across finance, AI, IoT, geospatial systems and automation. I favour **operational sustainability over theoretical perfection** — systems that survive in production at a cost their owner can carry.
+**MACROBAY is a one-person systems architecture studio**, led by a senior architect with 25+ years across finance, AI, IoT, geospatial systems and automation. I favour **operational sustainability over theoretical perfection** — systems that survive in production at a cost their owner can carry.
 
 🌐 **Portfolio site**: [work.macrobay.kr](https://work.macrobay.kr)
 
