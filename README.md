@@ -18,7 +18,7 @@
 **선별 프로젝트 & 원격 시니어 롤 / Select projects & senior remote roles**
 **MACROBAY · Solo Studio · South Korea · Remote Worldwide**
 
-[![Web](https://img.shields.io/badge/Web-macrobay.kr-brightgreen?style=for-the-badge&logo=vercel)](https://macrobay.kr)
+[![Web](https://img.shields.io/badge/Web-work.macrobay.kr-brightgreen?style=for-the-badge&logo=vercel)](https://work.macrobay.kr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-junebay-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/junebay)
 [![GitHub](https://img.shields.io/badge/GitHub-JuneBay-black?style=for-the-badge&logo=github)](https://github.com/JuneBay)
 [![Email](https://img.shields.io/badge/Email-contact@macrobay.kr-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@macrobay.kr)
@@ -53,7 +53,7 @@
 
 **MACROBAY is the one-person systems architecture studio of JoonBae Jhun**, a senior architect with 25+ years across finance, AI, IoT, geospatial systems and automation. I favour **operational sustainability over theoretical perfection** — systems that survive in production at a cost their owner can carry.
 
-🌐 **Portfolio site**: [macrobay.kr](https://macrobay.kr)
+🌐 **Portfolio site**: [work.macrobay.kr](https://work.macrobay.kr)
 
 ---
 
@@ -96,7 +96,7 @@
 | 10 | **어드민 · 백오피스 대시보드** | 근무평가·게시판/광고·키워드·유동인구 백오피스 (RBAC·RLS·차트·엑셀 · **폐쇄망 Docker 납품**) | Next.js · Supabase · Recharts · xlsx |
 
 → 각 카테고리에서 **작은 모듈 (1주 이내)** 부터 **풀스택 시스템 (1~3개월)** 까지 받습니다.
-→ **10+ 개의 라이브 서비스가 [macrobay.kr](https://macrobay.kr) 에서 실제로 돌고 있습니다.**
+→ **10+ 개의 라이브 서비스가 [work.macrobay.kr](https://work.macrobay.kr) 에서 실제로 돌고 있습니다.**
 
 ---
 
@@ -284,7 +284,7 @@ Financial Systems · Geospatial Decision Support · IoT Remote Monitoring · Sen
 For project enquiries and senior remote engagements, email me directly or reach me on LinkedIn.
 
 - 📧 [contact@macrobay.kr](mailto:contact@macrobay.kr) — Business email (직접 문의)
-- 🌐 [macrobay.kr](https://macrobay.kr) — Portfolio site
+- 🌐 [work.macrobay.kr](https://work.macrobay.kr) — Portfolio site
 - 💼 [LinkedIn — linkedin.com/in/junebay](https://linkedin.com/in/junebay)
 - 🏢 프리랜스 플랫폼 / Freelance platforms: [Upwork](https://www.upwork.com/freelancers/~01b49808a51af3b53c) · [Fiverr](https://www.fiverr.com/sellers/junebay) · [크몽](https://kmong.com/@JuneBay) · [위시켓](https://www.wishket.com/partners/p/somster/)
 

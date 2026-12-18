@@ -12,7 +12,7 @@
 **MACROBAY · Seoul, South Korea · Remote Worldwide**
 **Select projects & senior remote roles**
 
-[![Web](https://img.shields.io/badge/Web-macrobay.kr-brightgreen?style=for-the-badge&logo=vercel)](https://macrobay.kr)
+[![Web](https://img.shields.io/badge/Web-work.macrobay.kr-brightgreen?style=for-the-badge&logo=vercel)](https://work.macrobay.kr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-junebay-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/junebay)
 [![GitHub](https://img.shields.io/badge/GitHub-JuneBay-black?style=for-the-badge&logo=github)](https://github.com/JuneBay)
 [![Email](https://img.shields.io/badge/Email-contact@macrobay.kr-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@macrobay.kr)
@@ -42,7 +42,7 @@
 - $0 infrastructure · 3+ years zero-downtime — systems I built and have operated ever since
 - **Operational sustainability over theoretical perfection** — cost and continuity come first
 
-🌐 **Portfolio site**: [macrobay.kr](https://macrobay.kr)
+🌐 **Portfolio site**: [work.macrobay.kr](https://work.macrobay.kr)
 
 ---
 
@@ -85,7 +85,7 @@ The present stack did not appear overnight. It began with graphics and game soft
 | 10 | **Admin · Back-Office Dashboards** | Performance-eval · board/ads · keyword · people-counting back-offices (RBAC · RLS · charts · Excel · **air-gapped Docker delivery**) | Next.js · Supabase · Recharts · xlsx |
 
 → From **small modules (under 1 week)** to **full-stack systems (1–3 months)** in each category.
-→ **10+ live services are running in production at [macrobay.kr](https://macrobay.kr).**
+→ **10+ live services are running in production at [work.macrobay.kr](https://work.macrobay.kr).**
 
 ---
 
@@ -247,7 +247,7 @@ Results built on this philosophy:
 **For project enquiries and senior remote engagements, email me directly or reach me on LinkedIn.**
 
 - 📧 [contact@macrobay.kr](mailto:contact@macrobay.kr) — Business email
-- 🌐 [macrobay.kr](https://macrobay.kr) — Portfolio site
+- 🌐 [work.macrobay.kr](https://work.macrobay.kr) — Portfolio site
 - 💼 [LinkedIn — linkedin.com/in/junebay](https://linkedin.com/in/junebay)
 - 🏢 Freelance platforms: [Upwork](https://www.upwork.com/freelancers/~01b49808a51af3b53c) · [Fiverr](https://www.fiverr.com/sellers/junebay) · [Kmong](https://kmong.com/@JuneBay) · [Wishket](https://www.wishket.com/partners/p/somster/)
 
