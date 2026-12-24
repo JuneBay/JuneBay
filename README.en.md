@@ -8,7 +8,7 @@
 
 <div align="center">
 
-**Solo Systems Studio · End-to-End Architecture & Build · 25+ Years**
+**Solo Systems Studio · End-to-End Architecture & Build · 33 Years**
 **MACROBAY · Seoul, South Korea · Remote Worldwide**
 **Select projects & senior remote roles**
 
@@ -37,7 +37,7 @@
 ## Who I Am
 
 **MACROBAY is a one-person systems architecture studio.**
-- 25+ years of systems design and operations (finance, AI, IoT, geospatial, automation)
+- 33 years of systems design and operations (finance, AI, IoT, geospatial, automation)
 - I do not stop at writing code — I see it through from **business goal to working system**
 - $0 infrastructure · 3+ years zero-downtime — systems I built and have operated ever since
 - **Operational sustainability over theoretical perfection** — cost and continuity come first
