@@ -6,7 +6,7 @@
 
 *[← MACROBAY 메인으로 / Back to portfolio](../README.md)*
 
-**$0 Server · High Delivery Reliability · Long-Term Operation · Available for Similar Projects**
+**IoT sensor collection by email · No dedicated server · Available for Similar Projects**
 
 > 비슷한 작업 의뢰 가능합니다. 외주 문의는 [Upwork](https://www.upwork.com/freelancers/~01b49808a51af3b53c) · [Fiverr](https://www.fiverr.com/sellers/junebay) · [크몽](https://kmong.com/@JuneBay) · [위시켓](https://www.wishket.com/partners/p/somster/) 으로.
 
@@ -16,9 +16,9 @@
 
 ## 🎯 프로젝트 개요 / Project Overview
 
-**[KR]** **FarmStudio**는 원격 농장 모니터링을 위한 서버리스 IoT 데이터 수집 시스템으로, 100km 이상 떨어진 ESP32 장치로부터 센서·이미지 데이터를 전용 인프라 없이 수집합니다. 이메일 기반 비동기 데이터 파이프라인을 통해 **운영비 $0**를 달성했으며, 무인 유지보수 상태로 장기 연속 운영을 유지하고 있습니다.
+**[KR]** **FarmStudio**는 원격 농장 모니터링을 위한 서버리스 IoT 데이터 수집 시스템으로, 100km 이상 떨어진 ESP32 장치로부터 센서·이미지 데이터를 전용 인프라 없이 수집합니다. 이메일 기반 비동기 데이터 파이프라인을 통해 **수집 서버 비용 $0**를 달성했습니다. 자체 농장에서 2024년 10월부터 2025년 11월까지 모은 기록이 있습니다.
 
-**[EN]** **FarmStudio** is a serverless IoT data collection system for remote farm monitoring, collecting sensor and image data from ESP32 devices located 100km+ away without dedicated infrastructure. The system achieves **$0 operational costs** through an email-based asynchronous data pipeline and maintains long-term continuous operation with zero-touch maintenance.
+**[EN]** **FarmStudio** is a serverless IoT data collection system for remote farm monitoring, collecting sensor and image data from ESP32 devices located 100km+ away without dedicated infrastructure. The system achieves **$0 operational costs** through an email-based asynchronous data pipeline. It logged readings from our own farm from October 2024 to November 2025.
 
 **[KR]** 이메일 프로토콜을 활용한 "No-Database" 아키텍처로 설계되어, 이메일 고유의 store-and-forward 신뢰성과 **자가복구 데이터** 메커니즘(정규식 정규화 + 시계열 보간)을 통해 불안정한 시골 네트워크 환경에서도 높은 데이터 전달 신뢰성을 확보합니다.
 
@@ -27,16 +27,16 @@
 ### 핵심 지표 / Key Metrics
 - **서버 비용 $0** (이메일 기반 데이터 파이프라인)
 - **불안정한 시골 네트워크에서도 높은 데이터 전달 신뢰성**
-- **ESP32 장치 5대** 원격 관리 (100km 이상 거리)
+- **ESP32 센서 3대(농장과 실내)와 사진 기기 2대** · 100km 이상 떨어진 농장에서 수집
 - **OTA 펌웨어 업데이트**로 무인 유지보수
-- 장기 무개입 연속 운영
+- 농장 기록 **2024년 10월 ~ 2025년 11월** — 온도·습도 약 4,900건, 수온 약 4,400건 (중간에 빈 기간 있음)
 - 정규식 정규화 및 보간을 통한 **자가복구 데이터**
 
 - **$0 server costs** (email-based data pipeline)
 - **High data-delivery reliability** in unstable rural networks
-- **5 ESP32 devices** managed remotely (100km+ distance)
+- **3 ESP32 sensor units (farm and indoor) and 2 camera units**, collecting from a farm 100km+ away
 - **OTA firmware updates** for zero-touch maintenance
-- Long-term continuous operation without intervention
+- Farm records **Oct 2024 – Nov 2025** — about 4,900 temperature/humidity and 4,400 water-temperature readings, with gaps
 - **Self-healing data** through regex normalization and interpolation
 
 ---
@@ -62,11 +62,11 @@
 - **Self-Healing Data**: Implemented regex-based normalization and time-series interpolation to recover from sensor errors and data corruption
 
 ### 운영 우수성 / Operational Excellence
-- **장기 안정성**: 수동 개입이나 시스템 장애 없이 장기 연속 운영
+- **실제 기록**: 2024년 10월 ~ 2025년 11월 온도·습도 약 4,900건과 수온 약 4,400건, 중간에 빈 기간 있음(가장 긴 것 26일)
 - **원격 관리**: OTA(Over-The-Air) 펌웨어 업데이트로 100km 이상 떨어진 장치의 무인 유지보수 실현
 - **다중 포맷 통합**: 단일 데이터 파이프라인으로 서로 다른 데이터 포맷의 ESP32 센서를 통합 처리
 
-- **Long-Term Stability**: long-term continuous operation without manual intervention or system failures
+- **Actual Records**: about 4,900 temperature/humidity and 4,400 water-temperature readings from Oct 2024 to Nov 2025, with gaps (the longest 26 days)
 - **Remote Management**: OTA (Over-The-Air) firmware updates enable zero-touch maintenance for devices 100km+ away
 - **Multi-Format Integration**: Unified data pipeline handles heterogeneous ESP32 sensors with varying data formats
 
@@ -74,9 +74,17 @@
 
 ## 🏗️ 시스템 아키텍처 / System Architecture
 
-<div align="center">
-  <img src="../cards/arch/farmstudio_arch.jpg" alt="FarmStudio — System Architecture" width="100%">
-</div>
+```mermaid
+flowchart TD
+  subgraph F["Devices / 기기"]
+    S["3 ESP32 sensor units / 센서 3대"]
+    C["2 camera units / 사진 기기 2대"]
+  end
+  S -->|SMTP| G["Gmail mailbox / 메일함<br/>(data store / 저장소)"]
+  C -->|SMTP| G
+  G -->|IMAP| P["Python: regex parser · interpolation"]
+  P --> V["Charts / 그래프"]
+```
 
 **핵심 아키텍처 구성 요소 / Key Architecture Components:**
 - **ESP32 IoT 장치 / ESP32 IoT Devices**: SMTP 클라이언트 펌웨어를 탑재한 원격 센서 / Remote sensors with SMTP client firmware
@@ -111,15 +119,13 @@
 - **Batch Processing**: IMAP poller retrieves data on flexible schedules
 - **Result**: high data-delivery reliability in unstable networks
 
-### 3. 장기 운영 안정성 / Long-Term Operational Stability
+### 3. 원격 운영 / Remote Operation
 - **OTA 펌웨어 업데이트**: 물리적 접근 없이 원격 코드 배포
 - **자가복구 데이터**: 정규식 정규화 + 보간으로 오류에서 복구
-- **무인 유지보수**: 수동 개입 없이 장기 운영
 - **결과**: 원격지에서의 지속 가능한 운영
 
 - **OTA Firmware Updates**: Remote code deployment without physical access
 - **Self-Healing Data**: Regex normalization + interpolation recover from errors
-- **Zero-Touch Maintenance**: long-term operation without manual intervention
 - **Result**: Sustainable operation in remote locations
 
 ### 4. 다중 포맷 데이터 표준화 / Multi-Format Data Standardization
@@ -240,25 +246,25 @@ def interpolate_missing_data(timeseries):
 
 ## 📊 성능 지표 / Performance Metrics
 
-**[KR]** 이메일 store-and-forward 구조와 자가복구 데이터 메커니즘으로 불안정한 시골 네트워크에서도 높은 데이터 전달·파싱 신뢰성을 유지하며, Gmail 무료 등급을 활용해 운영비 $0로 장기간 무중단 가동합니다. OTA 원격 업데이트도 안정적으로 수행됩니다.
+**[KR]** 이메일 store-and-forward 구조와 자가복구 데이터 메커니즘으로 불안정한 시골 네트워크에서도 높은 데이터 전달·파싱 신뢰성을 유지하며, Gmail 무료 등급을 활용해 수집 서버를 따로 두지 않습니다. OTA 원격 업데이트도 안정적으로 수행됩니다.
 
-**[EN]** Email store-and-forward plus self-healing data mechanisms keep delivery and parsing reliable even on unstable rural networks, while the Gmail free tier keeps operating cost at $0 with long, uninterrupted uptime; OTA remote updates run reliably.
+**[EN]** Email store-and-forward plus self-healing data mechanisms keep delivery and parsing reliable even on unstable rural networks, while the Gmail free tier means there is no separate collection server; OTA remote updates run reliably.
 
 ---
 
 ## 🚀 실제 운영 사례 / Real-World Usage
 
-**[KR]** **FarmStudio**는 실제 농장 모니터링 운영 환경에 적극 배포되어 있습니다:
+**[KR]** **FarmStudio**는 자체 농장에서 2024년 10월부터 2025년 11월까지 온도·습도·수온을 모은 기록이 있습니다:
 
-- **상태**: 프로덕션 준비 완료, 장기 연속 운영
-- **배포**: 원격 농장 전역에 ESP32 장치 5대 (기지에서 100km 이상)
+- **기록**: 온도·습도 약 4,900건, 수온 약 4,400건 (중간에 빈 기간 있음)
+- **구성**: ESP32 센서 3대(농장과 실내)와 사진 기기 2대 · 농장은 기지에서 100km 이상
 - **활용 사례**: 온도, 습도, 토양 수분, 카메라 감시
 - **네트워크**: 잦은 단절이 있는 불안정한 시골 4G/LTE
 
-**[EN]** **FarmStudio** is actively deployed in production farm monitoring:
+**[EN]** **FarmStudio** was used on our own farm from October 2024 to November 2025 to log temperature, humidity and water temperature:
 
-- **Status**: Production-ready, long-term continuous operation
-- **Deployment**: 5 ESP32 devices across remote farm (100km+ from base)
+- **Records**: about 4,900 temperature/humidity and 4,400 water-temperature readings, with gaps
+- **Setup**: 3 ESP32 sensor units (farm and indoor) and 2 camera units; the farm is 100km+ from base
 - **Use Cases**: Temperature, humidity, soil moisture, camera surveillance
 - **Network**: Unstable rural 4G/LTE with frequent outages
 

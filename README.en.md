@@ -39,7 +39,7 @@
 **MACROBAY is a one-person systems architecture studio.**
 - 33 years of systems design and operations (finance, AI, IoT, geospatial, automation)
 - I do not stop at writing code — I see it through from **business goal to working system**
-- $0 infrastructure · 3+ years zero-downtime — systems I built and have operated ever since
+- $0 infrastructure — systems I build and run myself on serverless and public APIs
 - **Operational sustainability over theoretical perfection** — cost and continuity come first
 
 🌐 **Portfolio site**: [work.macrobay.kr](https://work.macrobay.kr)
@@ -76,7 +76,7 @@ The present stack did not appear overnight. It began with graphics and game soft
 | 1 | **AI Automation Pipelines** | WhatIF Factory: multi-model video automation, cost-optimised architecture | GPT-4o · Gemini · Runway · Veo · ElevenLabs · n8n |
 | 2 | **Financial / Market Data Systems** | Brokerage-API data integration, collection & processing automation; real-time dashboard & alerts (no auto-trading) | Python · Broker API · WebSocket · SQLite · FastAPI |
 | 3 | **Geospatial / Decision Support** | MyLandManager: $0 infrastructure, 100MB+ processing | Leaflet · Turf.js · VWorld API · Vercel |
-| 4 | **IoT Remote Monitoring** | FarmStudio: $0 server, high delivery reliability, 3+ years running | ESP32 · SMTP/IMAP · OTA firmware · self-healing data |
+| 4 | **IoT Remote Monitoring** | FarmStudio: ESP32 readings gathered by email, no collection server · farm records Oct 2024 – Nov 2025 | ESP32 · SMTP/IMAP · OTA firmware · self-healing data |
 | 5 | **Data Collection / Scraping Automation** | 6-account email integration, platform scraping | Playwright · BeautifulSoup · imaplib · MSAL OAuth2 |
 | 6 | **Workflow Automation / Admin / CRM** | Alert bots, daily reports, AI classification pipelines | Python · n8n · Telegram Bot API · Flask |
 | 7 | **LLM Pipelines · AI Agents** | Document auto-structuring (Structured Outputs), multi-stage model routing for API-cost efficiency, workflow automation agents | OpenAI GPT-4o · Claude · Gemini · FastAPI · PostgreSQL · Redis · BullMQ |
@@ -147,13 +147,13 @@ Case studies for each project are in the [`projects/`](./projects/) folder.
 ---
 
 ### 🌾 [FarmStudio](./projects/farm-studio.md)
-**Serverless IoT Remote Monitoring · 100km+ Unattended Operation 3+ Years**
+**Remote IoT sensor collection with no dedicated server**
 
 - Server cost: **$0** (email-based data pipeline)
 - High data delivery reliability on unreliable rural networks
-- 5 ESP32 devices, **100km+ remote** management
+- 3 ESP32 sensor units and 2 camera units, collecting from a farm **100km+ away**
 - **OTA firmware updates** — maintenance-free
-- **3+ years continuous** zero-downtime operation
+- Records from our own farm, **Oct 2024 – Nov 2025** — about 4,900 temperature/humidity and 4,400 water-temperature readings, with gaps
 
 → [View Case Study →](./projects/farm-studio.md)
 
@@ -238,7 +238,7 @@ Results built on this philosophy:
 - **$0 infrastructure** — serverless + public APIs
 - **Performance optimisation** — data structure optimization
 - **End-to-end automation** — from planning to deployment
-- **3+ years zero-downtime** — self-healing + remote management
+- **Remote sensor collection** — temperature, humidity and water-temperature records from our own farm (Oct 2024 – Nov 2025)
 
 ---
 

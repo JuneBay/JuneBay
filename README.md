@@ -48,7 +48,7 @@
 **MACROBAY는 1인 시스템 아키텍처 스튜디오입니다.**
 - 33년 시스템 설계·운영 (금융, AI, IoT, 지리정보, 자동화)
 - 코드만 짜고 끝내지 않습니다 — **"비즈니스 목표 → 작동하는 시스템"** 까지 제가 마무리짓습니다
-- $0 인프라 / 3년+ 무중단 운영 — 만들어 놓고 지금까지 직접 운영해 온 결과입니다
+- $0 인프라 — 서버리스와 공공 API 로 직접 만들고 직접 운영합니다
 - **"이론적 완벽함보다 현실 운영 가능성"** — 비용·운영 지속성 우선 설계
 
 **MACROBAY is a one-person systems architecture studio**, led by a senior architect with 33 years across finance, AI, IoT, geospatial systems and automation. I favour **operational sustainability over theoretical perfection** — systems that survive in production at a cost their owner can carry.
@@ -87,7 +87,7 @@
 | 1 | **AI 자동화 파이프라인** | WhatIF Factory: 멀티모델 영상 자동화, 비용 최적화 설계 | GPT-4o · Gemini · Runway · Veo · ElevenLabs · n8n |
 | 2 | **금융·증권 데이터 시스템** | 증권사 API 데이터 통합·수집·가공 자동화, 실시간 대시보드·다중 알림 (자동매매 미포함) | Python · 증권사 API · WebSocket · SQLite · FastAPI |
 | 3 | **지리정보 / 결정 지원** | MyLandManager: $0 인프라, 100MB+ 처리 | Leaflet · Turf.js · VWorld API · Vercel |
-| 4 | **IoT 원격 모니터링** | FarmStudio: $0 서버, 높은 전송 신뢰성, 3년+ 운영 | ESP32 · SMTP/IMAP · OTA 펌웨어 · 자가복구 데이터 |
+| 4 | **IoT 원격 모니터링** | FarmStudio: 센서값을 이메일로 모아 수집 서버를 따로 두지 않음 · 2024.10 ~ 2025.11 농장 기록 | ESP32 · SMTP/IMAP · OTA 펌웨어 · 자가복구 데이터 |
 | 5 | **데이터 수집 / 크롤링 자동화** | 공공데이터·공개 소스 수집 (공공 API · 정적/동적 웹) · 다중 계정 이메일 통합 · OAuth 토큰 자동 갱신 · ToS 준수·rate-limit 배려 | Playwright · BeautifulSoup · imaplib · MSAL OAuth2 |
 | 6 | **업무 자동화 / 어드민 / CRM** | 알림 봇, 일일 리포트, AI 분류 파이프라인 | Python · n8n · Telegram Bot API · Flask |
 | 7 | **LLM 파이프라인 · AI 에이전트** | 문서 자동 구조화(Structured Outputs), 멀티스테이지 모델 라우팅으로 API 비용 최적화, 업무 자동화 에이전트 | OpenAI GPT-4o · Claude · Gemini · FastAPI · PostgreSQL · Redis · BullMQ |
@@ -170,13 +170,13 @@
 
 <a href="./projects/farm-studio.md"><img src="./cards/farmstudio.jpg" alt="FarmStudio" width="100%"></a>
 
-**서버리스 IoT 원격 모니터링 · 100km+ 무인 운영 3년+**
+**서버를 따로 두지 않는 IoT 원격 센서 수집**
 
 - 서버 비용 **$0** (이메일 기반 데이터 파이프라인)
 - 불안정한 시골망에서도 높은 데이터 전송 신뢰성
-- ESP32 5개 장치, **100km+ 원격** 관리
+- ESP32 센서 3대와 사진 기기 2대 · **100km+ 떨어진** 농장에서 수집
 - **OTA 펌웨어 업데이트** — 무인 유지보수
-- **3년+ 무중단** 연속 운영 중
+- 자체 농장 기록 **2024년 10월 ~ 2025년 11월** — 온도·습도 약 4,900건, 수온 약 4,400건 (중간에 빈 기간 있음)
 
 → [케이스 스터디 보기 →](./projects/farm-studio.md)
 
@@ -274,7 +274,7 @@ Financial Systems · Geospatial Decision Support · IoT Remote Monitoring · Sen
 - **$0 인프라** — 서버리스·공공 API 활용
 - **성능 최적화** — 데이터 구조 최적화
 - **End-to-end 자동화** — 기획부터 배포까지 파이프라인화
-- **3년+ 무중단** — 자가복구 + 원격 관리
+- **원격 센서 수집** — 자체 농장 온도·습도·수온 기록 (2024.10 ~ 2025.11)
 
 ---
 
