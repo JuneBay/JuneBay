@@ -93,7 +93,7 @@
 | 7 | **LLM 파이프라인 · AI 에이전트** | 문서 자동 구조화(Structured Outputs), 멀티스테이지 모델 라우팅으로 API 비용 최적화, 업무 자동화 에이전트 | OpenAI GPT-4o · Claude · Gemini · FastAPI · PostgreSQL · Redis · BullMQ |
 | 8 | **ERP · 업무 시스템 구축/연동** | 맞춤형 ERP (입고·재고·판매·정산) · 구매·정산 자동화 AI 에이전트 · 솔루션 간 무손실 데이터 연동 | FastAPI · MSSQL · PostgreSQL · OpenAI Function Calling · LangGraph · openpyxl · APScheduler |
 | 9 | **커머스 · 오픈마켓 통합 / 예약 연동** | 5대 오픈마켓 주문 통합수집 → 상태 정규화 → 3PL 연동 (멱등·멀티테넌트 키 암호화) · 실시간 예약 연동 (선점 락·원자적 확정) | NestJS · TypeORM · MongoDB · PostgreSQL · Mongoose |
-| 10 | **어드민 · 백오피스 대시보드** | 근무평가·게시판/광고·키워드·유동인구 백오피스 (RBAC·RLS·차트·엑셀 · **폐쇄망 Docker 납품**) | Next.js · Supabase · Recharts · xlsx |
+| 10 | **어드민 · 백오피스 대시보드** | 근무평가·게시판/광고·키워드·유동인구 백오피스 (RBAC·RLS·차트·엑셀) | Next.js · Supabase · Recharts · xlsx |
 
 → 각 카테고리에서 **작은 모듈 (1주 이내)** 부터 **풀스택 시스템 (1~3개월)** 까지 받습니다.
 → **10+ 개의 라이브 서비스가 [work.macrobay.kr](https://work.macrobay.kr) 에서 실제로 돌고 있습니다.**

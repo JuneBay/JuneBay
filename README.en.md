@@ -82,7 +82,7 @@ The present stack did not appear overnight. It began with graphics and game soft
 | 7 | **LLM Pipelines · AI Agents** | Document auto-structuring (Structured Outputs), multi-stage model routing for API-cost efficiency, workflow automation agents | OpenAI GPT-4o · Claude · Gemini · FastAPI · PostgreSQL · Redis · BullMQ |
 | 8 | **ERP & Business Systems** | Custom ERP (inbound→inventory→sales→settlement) · procurement/settlement AI agent · zero-loss data sync | FastAPI · MSSQL · PostgreSQL · OpenAI Function Calling · LangGraph · openpyxl · APScheduler |
 | 9 | **E-Commerce · Marketplace Integration / Booking Sync** | 5-marketplace order collection → status normalization → 3PL sync (idempotent · multi-tenant key encryption) · real-time booking sync (optimistic lock · atomic confirm) | NestJS · TypeORM · MongoDB · PostgreSQL · Mongoose |
-| 10 | **Admin · Back-Office Dashboards** | Performance-eval · board/ads · keyword · people-counting back-offices (RBAC · RLS · charts · Excel · **air-gapped Docker delivery**) | Next.js · Supabase · Recharts · xlsx |
+| 10 | **Admin · Back-Office Dashboards** | Performance-eval · board/ads · keyword · people-counting back-offices (RBAC · RLS · charts · Excel) | Next.js · Supabase · Recharts · xlsx |
 
 → From **small modules (under 1 week)** to **full-stack systems (1–3 months)** in each category.
 → **10+ live services are running in production at [work.macrobay.kr](https://work.macrobay.kr).**
